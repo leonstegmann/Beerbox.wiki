@@ -1,0 +1,4 @@
+MVP = Minimum Viable Product 
+
+
+
