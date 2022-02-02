@@ -1,0 +1,3 @@
+- Codestyle for App- and Webdevelopement
+- Naming Conventions for methods, classes, variables, directories, ...
+ 
