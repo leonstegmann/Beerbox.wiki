@@ -1,5 +1,3 @@
-# Interviews
-
 ## Staff
 
 | Question | Answer|
