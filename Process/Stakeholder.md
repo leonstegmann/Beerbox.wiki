@@ -6,9 +6,10 @@
 Receiving an alternative to the current system, that is:
 - cheap
 - free adjustable |
-| Olav Røysland | Staff at BlueBox | |
+| Olav Røysland | Staff at BlueBox | | <p>
 - easy to operate
 - easy to learn
+</p>
 |
 
 Interests are partly thought up and should get adjusted as fast as possible
