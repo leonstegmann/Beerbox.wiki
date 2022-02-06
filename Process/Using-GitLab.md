@@ -9,4 +9,13 @@ The current workflow would be to:
 - the issues can get assigned within the board [Developement](https://gitlab.com/13Dexter31/beerbox/-/boards/3846219)
 
 ### Documentation
-For the Documentation of the 
+For the documentation of the project, the wiki contains the [Home](Home) website as entry point. Besides that, the wiki got split into Process and Product.
+
+As the name suggests, does the wiki content behind "Product" describe the developed product with all its implemented and also left out features.
+
+Pages behind "Process" on the other hand define the process of developing the product.
+
+A detailed and well-structured documentation is necessary for:
+- the smooth cooperation between the team members
+- easier hand over of the project at the end of the semester
+- documentation for the Prof. to establish a grade in the end
