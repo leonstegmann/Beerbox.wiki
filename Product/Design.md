@@ -2,14 +2,17 @@ Figma Link: https://www.figma.com/file/kNCniJuvHpP3ZaWwQVKWaI/BeerBox?node-id=11
 
 ## APP
 
-<img src="uploads/fdd094f0c3334465a7fda6ad9be7f8f9/image.png" width="800"><br>
-- the overview of tables providing access to:
+### Table Overview
+Overview of all tables providing access to:
   - [x] count of orders
   - [ ] visual display of waiting time (oldest order per table)
   - [ ] visual display of tables that get worked on by another device (only after implementation of multidivice)
+  - [ ] different table areas
+<img src="uploads/fdd094f0c3334465a7fda6ad9be7f8f9/image.png" width="800"><br>
 
+### Ordered Items
+Overview of ordered items and processed items.
 <img src="uploads/7a97f9aa400944ee6ad3f1c75f61d977/image.png" width="800"><br>
-- overview of ordered items and processed items
 
 ## Website
 
