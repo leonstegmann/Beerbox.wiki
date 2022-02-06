@@ -1,6 +1,7 @@
 [[_TOC_]]
 
-[Figma Link!](https://www.figma.com/file/kNCniJuvHpP3ZaWwQVKWaI/BeerBox?node-id=11%3A203)
+## Used Tool
+[Figma](https://www.figma.com/file/kNCniJuvHpP3ZaWwQVKWaI/BeerBox?node-id=11%3A203)
 
 ## APP
 
