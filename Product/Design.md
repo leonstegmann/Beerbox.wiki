@@ -8,6 +8,7 @@ Overview of all tables providing access to:
   - [ ] visual display of waiting time (oldest order per table)
   - [ ] visual display of tables that get worked on by another device (only after implementation of multidivice)
   - [ ] different table areas
+
 <img src="uploads/fdd094f0c3334465a7fda6ad9be7f8f9/image.png" width="800"><br>
 
 ### Ordered Items
