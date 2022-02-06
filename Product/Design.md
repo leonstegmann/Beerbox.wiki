@@ -21,8 +21,8 @@ Overview of ordered items and processed items.
 The website accessed by the customers in order to buy items of the menu.
 
 <p float="left">
-  <img src="uploads/da7487d6643f7f051c6ea9d3ae8d4b00/image.png" hight="500">
-  <img src="uploads/209d8268af771311b6019ac4d51b3e61/image.png" hight="500">
+  <img src="uploads/da7487d6643f7f051c6ea9d3ae8d4b00/image.png" hight="300">
+  <img src="uploads/209d8268af771311b6019ac4d51b3e61/image.png" hight="300">
 </p>
 
 The right image displays an alternating draft designed to be visually more pleasing and offering a better overview and navigation.
