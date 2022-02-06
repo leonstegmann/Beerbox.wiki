@@ -22,7 +22,6 @@ The website accessed by the customers in order to buy items of the menu.
 
 <p float="left">
   <img src="uploads/da7487d6643f7f051c6ea9d3ae8d4b00/image.png" height="500">
-
   <img src="uploads/209d8268af771311b6019ac4d51b3e61/image.png" height="500">
 </p>
 
