@@ -1,12 +1,13 @@
-- TOC
-{:toc}
+[[_TOC_]]
 
 # Stakeholder Matrix
 
 | Name| Role | Contact Information | Interest in the Project |
 | ------ | ------ | ------ | ------ |
+| Hannes Hoffmann | Developer | WhatsApp: +49 176 87820524 | <ul><li>getting a good grade</li><li>creating a cool and usable product</li></ul> |
+| Leon Stegmann | |  |  |
 | Arne Johan Øvrevik | Head of BlueBox | Mail: arne.johan.ovrevik@sia.no | <p> Receiving an alternative to the current system, that is: <br><ul><li>cheap</li><li>freely adjustable</li></ul></p>|
-| Olav Røysland | Staff at BlueBox | | <br><ul><li>easy to operate</li><li>easy to learn</li></ul>|
+| Olav Røysland | Staff at BlueBox | WhatsApp: +47 993 64 799 | <br><ul><li>easy to operate</li><li>easy to learn</li></ul>|
 
 Interests are partly thought up and should get adjusted as fast as possible
 
