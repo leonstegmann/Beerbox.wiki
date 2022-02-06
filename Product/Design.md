@@ -2,13 +2,13 @@ Figma Link: https://www.figma.com/file/kNCniJuvHpP3ZaWwQVKWaI/BeerBox?node-id=11
 
 ## APP
 
-<img src="uploads/fdd094f0c3334465a7fda6ad9be7f8f9/image.png" width="800">
+<img src="uploads/fdd094f0c3334465a7fda6ad9be7f8f9/image.png" width="800"><br>
 - the overview of tables providing access to:
   - [x] count of orders
   - [] visual display of waiting time (oldest order per table)
   - [] visual display of tables that get worked on by another device (only after implementation of multidivice)
 
-<img src="uploads/7a97f9aa400944ee6ad3f1c75f61d977/image.png" width="800">
+<img src="uploads/7a97f9aa400944ee6ad3f1c75f61d977/image.png" width="800"><br>
 - overview of ordered items and processed items
 
 ## Website
@@ -20,4 +20,4 @@ The website accessed by the customers in order to buy items of the menu.
   ![image](uploads/209d8268af771311b6019ac4d51b3e61/image.png)
 </p>
 
-The right image displays an alternating design draft
+The right image displays an alternating draft designed to be visually more pleasing and offering a better overview and navigation.
