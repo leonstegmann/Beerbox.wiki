@@ -19,3 +19,5 @@
 - Staff can print group of orders
 - Staff sees waiting time for oldest order per table
 - Staff sees which ordered items just got resolved
+- Staff is able to connect with multiple devices
+
