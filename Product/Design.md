@@ -9,19 +9,19 @@ Overview of all tables providing access to:
   - [ ] visual display of tables that get worked on by another device (only after implementation of multidivice)
   - [ ] different table areas
 
-<img src="uploads/fdd094f0c3334465a7fda6ad9be7f8f9/image.png" width="800"><br>
+<img src="uploads/fdd094f0c3334465a7fda6ad9be7f8f9/image.png" width="500"><br>
 
 ### Ordered Items
 Overview of ordered items and processed items.
-<img src="uploads/7a97f9aa400944ee6ad3f1c75f61d977/image.png" width="800"><br>
+<img src="uploads/7a97f9aa400944ee6ad3f1c75f61d977/image.png" width="500"><br>
 
 ## Website
 
 The website accessed by the customers in order to buy items of the menu.
 
 <p float="left">
-  ![image](uploads/da7487d6643f7f051c6ea9d3ae8d4b00/image.png)
-  ![image](uploads/209d8268af771311b6019ac4d51b3e61/image.png)
+  <img src="uploads/da7487d6643f7f051c6ea9d3ae8d4b00/image.png" width="200">
+  <img src="uploads/209d8268af771311b6019ac4d51b3e61/image.png" width="200">
 </p>
 
 The right image displays an alternating draft designed to be visually more pleasing and offering a better overview and navigation.
