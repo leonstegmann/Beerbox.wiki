@@ -5,9 +5,7 @@
 
 | Name| Role | Contact Information | Interest in the Project |
 | ------ | ------ | ------ | ------ |
-| Arne Johan Øvrevik | Head of BlueBox | Mail: arne.johan.ovrevik@sia.no | <p> Receiving an alternative to the current system, that is:
-- cheap
-- free adjustable |
+| Arne Johan Øvrevik | Head of BlueBox | Mail: arne.johan.ovrevik@sia.no | <p> Receiving an alternative to the current system, that is: <br><ul><li>cheap</li><li>free adjustable</li></ul></p>|
 | Olav Røysland | Staff at BlueBox | | <p>
 - easy to operate
 - easy to learn
