@@ -1,3 +1,12 @@
+# Stakeholder Matrix
+
+| Name| Role | Contact Information | Interest in the Project |
+| ------ | ------ | ------ | ------ |
+| | Head of BlueBox | Mail: arne.johan.ovrevik@sia.no | |
+| | | | |
+
+# Questions
+
 ## Staff
 
 | Question | Answer|
