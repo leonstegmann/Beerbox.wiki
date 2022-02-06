@@ -2,8 +2,16 @@
 
 | Name| Role | Contact Information | Interest in the Project |
 | ------ | ------ | ------ | ------ |
-| Arne Johan Øvrevik | Head of BlueBox | Mail: arne.johan.ovrevik@sia.no | |
-| Olav Røysland | Staff at BlueBox | | |
+| Arne Johan Øvrevik | Head of BlueBox | Mail: arne.johan.ovrevik@sia.no |
+Receiving an alternative to the current system, that is:
+- cheap
+- free adjustable |
+| Olav Røysland | Staff at BlueBox | |
+- easy to operate
+- easy to learn
+|
+
+Interests are partly thought up and should get adjusted as fast as possible
 
 # Questions
 
@@ -12,7 +20,9 @@
 | Question | Answer|
 | ------ | ------ |
 | How exactly looks your workflow? | |
+| Do you know of any obstacles while operating an app while working? | |
 | What are must-have features? | |
+| What are common and uncommon scenarios while using the current system? | |
 
 ## Customer
 
@@ -22,9 +32,11 @@
 | What is good in the old system? | |
 | What could have done better/is missing? | |
 
-## BlueBox IT
+## Head of BlueBox
 
 | Question | Answer|
 | ------ | ------ |
 | How is the current system deployed? | |
 | Can we use the source code of the old system? | |
+| What hardware is available? | |
+| What features would be utterly necessary for a first version? | |
