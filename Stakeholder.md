@@ -2,8 +2,8 @@
 
 | Name| Role | Contact Information | Interest in the Project |
 | ------ | ------ | ------ | ------ |
-| | Head of BlueBox | Mail: arne.johan.ovrevik@sia.no | |
-| | | | |
+| Arne Johan Øvrevik | Head of BlueBox | Mail: arne.johan.ovrevik@sia.no | |
+| Olav Røysland | Staff at BlueBox | | |
 
 # Questions
 
