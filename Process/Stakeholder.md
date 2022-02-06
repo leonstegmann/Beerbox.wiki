@@ -1,3 +1,6 @@
+- TOC
+{:toc}
+
 # Stakeholder Matrix
 
 | Name| Role | Contact Information | Interest in the Project |
@@ -15,8 +18,6 @@ Receiving an alternative to the current system, that is:
 Interests are partly thought up and should get adjusted as fast as possible
 
 # Questions
-
-{:toc}
 
 ## Staff
 
