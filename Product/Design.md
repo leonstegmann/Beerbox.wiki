@@ -2,9 +2,11 @@ Figma Link: https://www.figma.com/file/kNCniJuvHpP3ZaWwQVKWaI/BeerBox?node-id=11
 
 # APP
 
-![image](uploads/fdd094f0c3334465a7fda6ad9be7f8f9/image.png  = 250x)
+![image](uploads/fdd094f0c3334465a7fda6ad9be7f8f9/image.png)
 
-![image](uploads/7a97f9aa400944ee6ad3f1c75f61d977/image.png = 250x)
+<img src="uploads/fdd094f0c3334465a7fda6ad9be7f8f9/image.png" width="250">
+
+![image](uploads/7a97f9aa400944ee6ad3f1c75f61d977/image.png)
 
 # Website
 
