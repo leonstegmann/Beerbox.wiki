@@ -5,7 +5,7 @@
 | Name| Role | Contact Information | Interest in the Project |
 | ------ | ------ | ------ | ------ |
 | Hannes Hoffmann | Developer | WhatsApp: +49 176 87820524 | <ul><li>getting a good grade</li><li>creating a cool and usable product</li></ul> |
-| Leon Stegmann | |  |  |
+| Leon Stegmann | Developer | Whatsapp: +49 176 57870283 | Getting familiar with Java and Anroit Studios and having a created something usefull |
 | Arne Johan Øvrevik | Head of BlueBox | Mail: arne.johan.ovrevik@sia.no | <p> Receiving an alternative to the current system, that is: <br><ul><li>cheap</li><li>freely adjustable</li></ul></p>|
 | Olav Røysland | Staff at BlueBox | WhatsApp: +47 993 64 799 | <br><ul><li>easy to operate</li><li>easy to learn</li></ul>|
 
