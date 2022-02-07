@@ -20,7 +20,7 @@ This contains that the staff needs to see and be able to process orders. Further
 
 On the customers' side, for now, it is only necessary to send an item order corresponding to the customers' table.
 
-Until further imformations, regarding the current system, got gathered, the focus of the project is the application side which is accessible from the staff and not the customer. 
+Until further information, regarding the current system, is gathered, the focus of the project is the application side which is accessible from the staff and not the customer. 
 
 For further specifications see [Userstories](https://gitlab.com/13Dexter31/beerbox/-/wikis/Product/Userstories).
 
@@ -30,5 +30,7 @@ For further specifications see [Userstories](https://gitlab.com/13Dexter31/beerb
 
 The difficulties will be to establish a safe payment method as security aspects need to be taken into account.
 
-Additionally features that make the work for the staff easier and faster, while having reliability on the first place of priority.
+
+Additionally, the Interactions must be adapted for the workflow behind the bar (e.g. wet fingers).
+
 
