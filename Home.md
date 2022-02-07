@@ -6,8 +6,7 @@ To develop an ordering management system to optimize the work efficiency and ove
 
 Ordering management systems in Restaurants have a huge impact on Efficiency and workflow.
 The local student center BlueBox Contains a bar managed by students, for students.
-As the currently operating system is only a website ending unorganized orders to the printer behind the bar counter, our project idea was to optimize this process for a better overview and workflow for the staff.
-
+As the currently operating system is only a website ending unorganized orders to the printer behind the bar counter, our project idea was to optimize this process for a better overview and workflow for the staff.<br>
 This will be achieved by an application running on a device like a tablet, located at the bar counter. The customer will still access the ordering website via QR-code on his table.
 The benefits of digitalizing the system are not only that orders can be sorted by tables for a better overview, ...
 
