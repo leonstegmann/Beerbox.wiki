@@ -1,6 +1,6 @@
 ## Vision
 
-To develop an ordering management system to optimize the work efficiency and overall working atmosphere at BlueBox.
+To develop an ordering management system to optimize the work efficiency and overall working flow at BlueBox.
 
 ## Definition of the Product
 
