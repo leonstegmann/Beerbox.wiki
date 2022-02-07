@@ -10,6 +10,8 @@ As the currently operating system is only a website ending unorganized orders to
 This will be achieved by an application running on a device like a tablet, located at the bar counter. The customer will still access the ordering website via QR-code on his table.
 The benefits of digitalizing the system are not only that orders can be sorted by tables for a better overview, ...
 
+The benefits of digitalizing the system lay primarily in an optimized overview for orders in general, but also by providing extra information like waiting time.
+
 
 ## MVP
 
