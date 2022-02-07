@@ -6,16 +6,15 @@ To develop an ordering management system to optimize the work efficiency and ove
 
 Ordering management systems in Restaurants have a huge impact on Efficiency and workflow.
 The local student center BlueBox Contains a bar managed by students, for students.
-As the current operating system is only a website ending unorganized orders to the printer behind the bar counter, our project idea was to optimize this process for a better overview and workflow for the staff.<br>
-This will be achieved by an application running on a device like a tablet, located at the bar counter. The customer will still access the ordering website via QR-code on his table.
-The benefits of digitalizing the system are not only that orders can be sorted by tables for a better overview, ...
+As the current operating system is only a website ending unorganized orders to the printer behind the bar counter, our project idea was to optimize this process for a better overview and workflow for the staff.
 
+This will be achieved by an application running on a device like a tablet, located at the bar counter. The customer will still access the ordering website via QR-code on his table.
 The benefits of digitalizing the system lay primarily in an optimized overview for orders in general, but also by providing extra information like waiting time.
 
 
 ## MVP
 
-Adapted to the <span dir="">available time period</span> of development, the MVP contains only the most basic features to run the system. Additionally, it needs to be said that the focus of the project is the application side which is accessible from the staff and not the customer. 
+Adapted to the available time period of development, the MVP contains only the most basic features to run the system. Additionally, it needs to be said that the focus of the project is the application side which is accessible from the staff and not the customer. 
 
 As follows, the staff needs to see and be able to process orders. Furthermore, it is required that the staff has a GUI with a time-synchronized table Overview displaying the number of orders per table.
 
