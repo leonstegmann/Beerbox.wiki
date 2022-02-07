@@ -1,8 +1,11 @@
 ## Vision
 
-Develop an ordering management app to improve the work efficienncy at Bluebox.
+To develop an ordering management system to optimize the work efficiency and overall working atmosphere at BlueBox.
 
-## Definition of the MVP
+## Definition of the Product
+
+
+## MVP
 
 * Staff can see and process orders
 * Staff has Table Overview
