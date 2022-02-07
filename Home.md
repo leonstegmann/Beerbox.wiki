@@ -12,16 +12,18 @@ This will be achieved by an application running on a device like a tablet, locat
 The benefits of digitalizing the system lay primarily in an optimized overview for orders in general, but also by providing extra information like waiting time.
 
 
+
 ## MVP
 
-Adapted to the available time period of development, the MVP contains only the most basic features to run the system. Additionally, it needs to be said that the focus of the project is the application side which is accessible from the staff and not the customer. 
+Due to the limited project time, the focus is on realizing an MVP. 
+This contains that the staff needs to see and be able to process orders. Furthermore, it is required that the staff has a [GUI](https://gitlab.com/13Dexter31/beerbox/-/wikis/Product/Design) with a time-synchronized table overview displaying the number of orders per table.
 
-As follows, the staff needs to see and be able to process orders. Furthermore, it is required that the staff has a GUI with a time-synchronized table Overview displaying the number of orders per table.
+On the customers' side, for now, it is only necessary to send an item order corresponding to the customers' table.
 
-On the customers' side, for now, it is only necessary to send an item order corresponding to the customers 
-table.
+Until further imformations, regarding the current system, got gathered, the focus of the project is the application side which is accessible from the staff and not the customer. 
 
-Further specifications can be found in [Userstories](https://gitlab.com/13Dexter31/beerbox/-/wikis/Product/Userstories).
+For further specifications see [Userstories](https://gitlab.com/13Dexter31/beerbox/-/wikis/Product/Userstories).
+
 
 
 ## Challanges
