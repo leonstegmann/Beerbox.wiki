@@ -1,3 +1,1 @@
-- Codestyle for App- and Webdevelopement
-- Naming Conventions for methods, classes, variables, directories, ...
- 
+Codestyle & Naming Conventions for this project are defined in [CodestyleAndNamingconvention.pdf](uploads/bfc4705f5a478616e713cd95e8e5f88d/CodestyleAndNamingconvention.pdf)
