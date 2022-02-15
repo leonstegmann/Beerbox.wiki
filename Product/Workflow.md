@@ -1,2 +1,2 @@
 Describing the current ordering system workflow at Bluebox 
-[order_workflow](uploads/353037a386d5f444b8ae277651873d06/current_ordering_system_Bluebox_workflow.png)
+![order workflow](uploads/90ab71b89f68f8f921b3d5f926df840a/current_ordering_system_Bluebox_workflow.drawio.svg)
