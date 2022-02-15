@@ -6,7 +6,7 @@
 ## APP
 
 ### Table Overview
-Overview of all tables providing access to:
+Overview of all tables providing access to (in MVP):
   - [x] count of orders
   - [ ] visual display of waiting time (oldest order per table)
   - [ ] visual display of tables that get worked on by another device (only after implementation of multidivice)
