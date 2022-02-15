@@ -35,7 +35,7 @@ Interests are partly thought up and should get adjusted as fast as possible
 | Question | Answer|
 | ------ | ------ |
 | What software is used for the current system, and how is it deployed? | [Current System](https://gitlab.com/13Dexter31/beerbox/-/wikis/Product/Curent-System)|
-| Can we use old system and only expand it? | <p>It's possible to only develop an app replacing one of the systems for now.</p> |
+| Can we use old system and only expand it? | <p>It's possible to only develop an app replacing one of the [Current Systems](https://gitlab.com/13Dexter31/beerbox/-/wikis/Product/Curent-System) for now.</p> |
 | What hardware is available? | |
 | What features would be utterly necessary for a first version? | [MVP](https://gitlab.com/13Dexter31/beerbox/-/wikis/Process/Using-GitLab) + managing Items |
 | BlueBox or Bluebox? | Bluebox |
