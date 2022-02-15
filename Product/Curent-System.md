@@ -1,0 +1,17 @@
+The currently deployed systems consists of 2 external managed Web-Apps separately handling the administration, statistics, payment and additional features.
+
+This results in a good amount of additional workload for managing the displayed items twice, merging statistics and handling other thins.
+
+## Light Speed
+![image](uploads/7230ead9ac96172aa85dd52034d24356/image.png)
+
+[Lightspeed ](https://www.lightspeedhq.com/) handles all the orders made at the bar.
+
+
+
+
+
+
+
+## Favrit
+![image](uploads/67aa9c4c3f4f344985b608f3365497d8/image.png)
