@@ -34,7 +34,8 @@ Interests are partly thought up and should get adjusted as fast as possible
 
 | Question | Answer|
 | ------ | ------ |
-| How is the current system deployed? | |
-| Can we use the source code of the old system? | |
+| What software is used for the current system, and how is it deployed? | |
+| Can we use old system and only expand it? | |
 | What hardware is available? | |
 | What features would be utterly necessary for a first version? | |
+| BlueBox or Bluebox? | |
