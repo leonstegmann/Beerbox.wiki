@@ -47,14 +47,11 @@ Unexplored Options:
 
 ## Hosting
 
-# Database
-## Menu
-## Logs
+## Database
+### Menu
+### Logs
 
-# Hosting
-
-# Login
-
+## Login
 
 # Version Control System
 
