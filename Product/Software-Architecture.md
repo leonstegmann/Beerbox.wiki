@@ -1,1 +1,3 @@
-[WIP]
+[Softwarearchitecture.drawio](uploads/29c3af06f840f7c1790bb131ab8ad68a/Softwarearchitecture.drawio)
+
+![Softwarearchitecture.drawio](uploads/a811f05b67b1d4d6febb526aa70767f7/Softwarearchitecture.drawio.png)
