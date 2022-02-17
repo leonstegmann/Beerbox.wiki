@@ -126,12 +126,13 @@ It was decided to not use Kubernetes because it would be overkill and can still 
 
 Not necessary for now.
 
-# Version Control System
+# Code Management
+## Version Control System
 
 By default, it was decided to use Git as the VCS.
 GitLab was chosen as the web app to manage handle git.
 
-# IDE
+## IDE
 
 Webstorm for Frontend and IntelliJ for Backend?
 
