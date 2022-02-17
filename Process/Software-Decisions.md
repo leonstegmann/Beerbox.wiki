@@ -14,9 +14,26 @@
 | Option | Pro | Con |
 | ------ | ------ | ------ |
 | React | biggest framework right now | |
-| Angular | | |
+| Angular | | steep learnig courve |
 | Vue| considered as easier and fun to use | |
-| Svelte | easy to learn | less options |
+| Svelte | easy to learn and lihgtweight | less options |
+
+Mentionable:
+- Materialize (based on Material Design)
+- Bulma
+- Foundation
+
+React is one of the most popular if not the most popular framework with a lot of options.
+Svelte would also have been a great choice, but for this course we will go with React.
+
+UI Kits (for React):
+- Material UI
+- Onsen UI
+- Chakra UI
+- React Bootstrap
+
+We will go with Material UI as it is one of the most popular for React based apps.
+
 
 ## CSS-Frameworks/Libs
 
@@ -24,8 +41,8 @@
 | ------ | ------ | ------ |
 | Sass | easy to learn | |
 | Bootstrap| <ul><li>easier to get started quickly</li><li>very popular</li> | much overload |
+| Tailwind CSS | low level | | |
 | Mantine | many out of the box elements | specific to react |
-
 
 Unexplored Options:
 - Ant Design
@@ -46,12 +63,12 @@ NPM
 
 | Option | Matching Framework (suggestion) | Pro | Con |
 | ------ | ------ | ------ | ------ |
-| Node.js | Express | prob best JavaScript based backend option | JavaScript is trash ;p |
+| Node.js | Express / Fastify | prob best JavaScript based backend option | JavaScript is trash ;p |
 | Python | Django | less acclimatization | |
-| GoLang | | modern and fast | | 
+| GoLang | Beego | modern and fast | | 
 | Ruby | Ruby on Rails | widely used | out of date |
-| Java | Spring MVC | widely used | not as fast |
-| Kotlin | Javalin | | |
+| Java | Spring / Struts | widely used | not as fast |
+| Kotlin | Spring| | |
 
 - Socket.io & Real-Time Technologies
 
@@ -66,7 +83,14 @@ NPM
 
 - 
 
-## Login
+## Authentication
+
+Look into:
+
+- JSON Web Tokens
+- Cookies & Sessions
+- OAuth 
+- protecting endpoints and routs
 
 ## Package Manager
 
@@ -85,12 +109,13 @@ Maven
 
 | Option | Pro | Con |
 | ------ | ------ | ------ |
+| Apache http server | | |
 | Tomcat | super basic | |
 | Nginx | modern, small, still quite simple | |
 
-- Server Side Rendering?
-- Static Site Generator?
-- Headless CMS?
+- Server Side Rendering? -> Next.js for React based services (Remix would also be an option but its quite new)
+- Static Site Generator? -> Gatsby / Next.js
+- Headless CMS? -> Strapi (Node.js based) / GraphCMS (lightweight and intuitive)
 
 ## Containerization
 
@@ -107,3 +132,7 @@ By default, it was decided to use Git as the VCS.
 GitLab was chosen as the web app to manage handle git.
 
 # IDE
+
+Webstorm for Frontend and IntelliJ for Backend?
+
+# Summery
