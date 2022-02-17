@@ -20,7 +20,7 @@
 | Option | Pro | Con |
 | ------ | ------ | ------ |
 | Sass | - easy to learn | |
-| Bootstrap| <ol><li>easier to get started quickly</li><li>very popular</li> | - much overload |
+| Bootstrap| <ul><li>easier to get started quickly</li><li>very popular</li> | - much overload |
 | Mantine | - many out of the box elements | - specific to react |
 
 Unexplored Options:
