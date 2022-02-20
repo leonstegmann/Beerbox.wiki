@@ -35,4 +35,5 @@ The right image displays an alternating draft designed to be visually more pleas
 
 <img src="uploads/aa7d385daf1321ba57a1a2e419706ce9/table_icon.drawio.png" height="500">
 
-[table_icon.drawio](uploads/23b2263a972c2bfe2866649141143f17/table_icon.drawio)
+[table_icon.drawio](uploads/be8f80980f8eaa2e39f8983893e6de7e/table_icon.drawio)
+
