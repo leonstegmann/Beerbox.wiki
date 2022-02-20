@@ -33,6 +33,6 @@ The right image displays an alternating draft designed to be visually more pleas
 
 # Designed Icons
 
-<img src="uploads/aa7d385daf1321ba57a1a2e419706ce9/table_icon.drawio.png", height="500">
+<img src="uploads/aa7d385daf1321ba57a1a2e419706ce9/table_icon.drawio.png" height="500">
 
-[drawio file](uploads/2a8b208f03431c0d10fa3da1916a2e8f/table_icon.drawio)
+[table_icon.drawio](uploads/23b2263a972c2bfe2866649141143f17/table_icon.drawio)
