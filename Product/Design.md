@@ -1,4 +1,5 @@
 [[_TOC_]]
+# Drafts 
 
 ## Used Tool
 [Figma](https://www.figma.com/file/kNCniJuvHpP3ZaWwQVKWaI/BeerBox?node-id=11%3A203)
@@ -29,3 +30,9 @@ The website accessed by the customers in order to buy items of the menu.
 </p>
 
 The right image displays an alternating draft designed to be visually more pleasing and offering a better overview and navigation.
+
+# Designed Icons
+
+<img src="uploads/aa7d385daf1321ba57a1a2e419706ce9/table_icon.drawio.png", height="500">
+
+[drawio file](uploads/2a8b208f03431c0d10fa3da1916a2e8f/table_icon.drawio)
