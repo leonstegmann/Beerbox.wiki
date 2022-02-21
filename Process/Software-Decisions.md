@@ -1,15 +1,42 @@
 [[_TOC_]]
 
-# Frontend
+# Decisions
 
-## Languages
+## Frontend
+
+### Framework
+
+Framework: Flutter
+Language: Dart
+
+Considering the use-case of using multiple web-apps accessed by mainly mobile devices and tablets, it was decided to use Flutter to develop accordingly designed apps. The next biggest consideration was the React framework together with Bootstrap and other matching tools and typescript instead of JavaScript. The main advantage would have been the big and sturdy community behind it. Flutter did win the race after test implementing both because of its pleasant first development impression.
+
+### Hosting
+
+Yet to be decided.
+
+Prob by using Docker for deployment.
+
+## Backend
+
+### Database
+
+**Relational Database** for holding the menu and order related stuff.
+
+How the logging will be handled is till to be decided.
+
+# Considerations
+
+## Frontend
+
+### Languages
 
 | Option | Pro | Con |
 | ------ | ------ | ------ |
 | Plain HTML, CSS & JS | very basic and fundamental | not very very comfortable to use |
 | Typescript instead of JS| additional operations to learn | <ul><li>more robiust</li><li>easyer to find flaws</li>  |
 
-## JS-Frameworks
+### JS-Frameworks
 
 | Option | Pro | Con |
 | ------ | ------ | ------ |
@@ -35,7 +62,7 @@ UI Kits (for React):
 We will go with Material UI as it is one of the most popular for React based apps.
 
 
-## CSS-Frameworks/Libs
+### CSS-Frameworks/Libs
 
 | Option | Pro | Con |
 | ------ | ------ | ------ |
@@ -53,13 +80,13 @@ Unexplored Options:
 - Tailwind CSS
 - Bulma
 
-## Package Manager
+### Package Manager
 
 NPM
 
-# Backend
+## Backend
 
-## Programming Language
+### Programming Language
 
 | Option | Matching Framework (suggestion) | Pro | Con |
 | ------ | ------ | ------ | ------ |
@@ -72,18 +99,18 @@ NPM
 
 - Socket.io & Real-Time Technologies
 
-## Database
+### Database
 
-### Menu
+#### Menu
 
 - PostgresSQL?
 - Firebase?
 
-### Logs
+#### Logs
 
 - 
 
-## Authentication
+### Authentication
 
 Look into:
 
@@ -92,20 +119,20 @@ Look into:
 - OAuth 
 - protecting endpoints and routs
 
-## Package Manager
+### Package Manager
 
-Maven
+Maven?
 
-# DevOps
+## DevOps
 
-## Hosting
+### Hosting
 
 | Option | Pro | Con |
 | ------ | ------ | ------ |
 | Heroku | simple | |
 | Digital Ocean | good for scalling | - takes more knowledge |
 
-## Webserver
+### Webserver
 
 | Option | Pro | Con |
 | ------ | ------ | ------ |
@@ -117,23 +144,21 @@ Maven
 - Static Site Generator? -> Gatsby / Next.js
 - Headless CMS? -> Strapi (Node.js based) / GraphCMS (lightweight and intuitive)
 
-## Containerization
+### Containerization
 
 Out of personal experiences, Docker is used to deploy components.
 It was decided to not use Kubernetes because it would be overkill and can still be added later on.
 
-## CI/CD
+### CI/CD
 
 Not necessary for now.
 
-# Code Management
-## Version Control System
+## Code Management
+### Version Control System
 
 By default, it was decided to use Git as the VCS.
 GitLab was chosen as the web app to manage handle git.
 
-## IDE
+### IDE
 
 Webstorm for Frontend and IntelliJ for Backend?
-
-# Summery
