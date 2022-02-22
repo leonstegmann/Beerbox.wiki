@@ -15,7 +15,7 @@ It could be triggered regularly after a certain time interval or after the first
 
 ## Parameter 2 : gathering by Item-counter
 
-The algorithm should also include the maximun that a tray can handle. With this information a  timer can be aborted and the orders can be send to the printer immediatly if a certain amount of Items has been achieved.
+The algorithm should also include the maximun that a tray can handle. With this information a  timer can be aborted and the orders can be send to the printer immediatly if a certain amount of Items has been reached.
 Important is that this parameter should only be secondary, as the worst case scenario would be only a small amout of people in the bar, ordering not enough items to fill a tray.
 
 ## Method 1 : Sorting by Table
