@@ -7,13 +7,13 @@ Incoming orders are naturally chronologically listed. In order to increase effic
 
 # Ideas
 
-## Parameter 1 : gathering by Timer
+## Parameter 1 : Gathering by Timer
 
 To solve this, one option is to use a timer after which the received orders can be sorted and then printed out. An estimated timer value of 30 seconds to 1 minute would probably increase efficiency without interrupting the workflow.
 The timer could be either referring to one area of the tables or one specific table.
 It could be triggered regularly after a certain time interval or after the firstorder of a table or a table area has been send.
 
-## Parameter 2 : gathering by Item-counter
+## Parameter 2 : Gathering by Item-counter
 
 The algorithm should also include the maximun that a tray can handle. With this information a  timer can be aborted and the orders can be send to the printer immediatly if a certain amount of Items has been reached.
 Important is that this parameter should only be secondary, as the worst case scenario would be only a small amout of people in the bar, ordering not enough items to fill a tray.
