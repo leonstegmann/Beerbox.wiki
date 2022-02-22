@@ -1,6 +1,6 @@
 # Concepts of Orders
 
-## initial situation
+## Initial Situation
 
 Incoming orders are naturally chronologically listed. In order to increase efficiency the goal is to list the orders by area before sending the command to the printer. This saves the runner time when distributing the orders on a tray.
 
@@ -13,7 +13,7 @@ To solve this, one option is to use a timer after which the received orders can 
 The timer could be either referring to one area of the tables or one specific table.
 It could be triggered regularly after a certain time interval or after the firstorder of a table or a table area has been send.
 
-## Parameter Items
+## Parameter Item-counter
 
 The algorithm should also include the maximun that a tray can handle. With this information a  timer can be aborted and the orders can be send to the printer immediatly if a certain amount of Items has been achieved.
 Important is that this parameter should only be secondary, as the worst case scenario would be only a small amout of people in the bar, ordering not enough items to fill a tray.
@@ -29,12 +29,12 @@ This leads to the idea of areas, in which the tables can be classified in (for e
 Important to mention is that this Method would require a flexibel graphical display of the tables or at least a specific order in which the tables are always placed (for example tables 1 to 5 close together,...).
 Additionally the areas could be assigned to one each runner.
 
-## Method 3 : Sorting by staff or item
+## Method 3 : Sorting by Staff or Item-type
 
 As when it comes to efficiency, every empolyee has his own specific workstation. It would therefor be possible to sort orders by workstation or items themselves for a faster procedure.
 But overall this is most likely not as beneficial as the previuous methods.
 
-## The printout
+## The Printout
 
 The printout has to be printed out automatically for time saving purposes.
 It should contain the Items ordered, the table number and the time the order was made.
