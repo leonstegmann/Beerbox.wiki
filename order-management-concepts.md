@@ -7,7 +7,7 @@ Incoming orders are naturally chronologically listed. In order to increase effic
 
 # Ideas
 
-## Parameter Time
+## Parameter Timer
 
 To solve this, one option is to use a timer after which the received orders can be sorted and then printed out. An estimated timer value of 30 seconds to 1 minute would probably increase efficiency without interrupting the workflow.
 The timer could be either referring to one area of the tables or one specific table.
