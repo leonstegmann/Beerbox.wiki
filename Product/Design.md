@@ -18,7 +18,8 @@ Overview of all tables providing access to (in MVP):
 ### Ordered Items
 Overview of ordered items and processed items.
 
-<img src="uploads/7a97f9aa400944ee6ad3f1c75f61d977/image.png" width="500"><br>
+[comment]: <img src="uploads/7a97f9aa400944ee6ad3f1c75f61d977/image.png" width="500"><br>
+<img src="uploads/bc3e88cdcce6b483686d046f4020cc57/Orders_Table.png" width="500"><br>
 
 ## Website
 
