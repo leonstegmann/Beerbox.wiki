@@ -28,7 +28,7 @@ Interests are partly thought up and should get adjusted as fast as possible
 | ------ | ------ |
 | How exactly looks your flow while ordering? | |
 | What is good in the old system? | |
-| What could have done better/is missing? | |
+| What could have done better/is missing? | - switching to other tables |
 
 ## Head of BlueBox
 
