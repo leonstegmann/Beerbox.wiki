@@ -13,17 +13,26 @@ Considering the use-case of using multiple web-apps accessed by mainly mobile de
 
 ### Hosting
 
-Yet to be decided.
+The frontends and parts of the backend have yet to be deployed, as the development had to focus on the creation of the MVP. 
 
-Prob by using Docker for deployment.
+Actually deployed is the Order's database on Heroku, serving as the main data storage and exchange for the moment.
 
 ## Backend
 
 ### Database
 
+#### Orders
+
 **Relational Database** for holding the menu and order related stuff.
 
-How the logging will be handled is till to be decided.
+The implementation of SQLite as an often used database resulted in major troubles in terms of file management. Therefor, PostgreSQL was chosen as the next best option for a proper SQL-based database.
+
+Currently, the database is hosted by Heroku, serving as the main data storage and exchange for the moment.
+
+### Logging
+
+How the logging will be handled is still to be decided.
+The "debugPrint()" was used occasionally for the development and should get exchanged in future versions.
 
 # Considerations
 
@@ -119,9 +128,6 @@ Look into:
 - OAuth 
 - protecting endpoints and routs
 
-### Package Manager
-
-Maven?
 
 ## DevOps
 
