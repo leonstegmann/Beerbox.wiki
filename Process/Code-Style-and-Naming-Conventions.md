@@ -1,0 +1,1 @@
+Codestyle & Naming Conventions for this project are defined in [CodestyleAndNamingconvention.pdf](uploads/bfc4705f5a478616e713cd95e8e5f88d/CodestyleAndNamingconvention.pdf)
